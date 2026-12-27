@@ -9,7 +9,7 @@ from sklearn.model_selection import train_test_split
 from sklearn.pipeline import Pipeline
 from sklearn.preprocessing import OrdinalEncoder
 
-st.set_page_config(page_title="Car Price Predictor", page_icon="🚗", layout="wide")
+st.set_page_config(page_title="Car Price Predictor", layout="wide")
 
 st.markdown("<h1 style='text-align: center;'>🚗 Car Price Predictor</h1>", unsafe_allow_html=True)
 st.markdown("<p style='text-align: center;'>Find the estimated listing price of a used car in Pakistan.</p>", unsafe_allow_html=True)
