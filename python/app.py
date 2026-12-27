@@ -11,8 +11,8 @@ from sklearn.preprocessing import OrdinalEncoder
 
 st.set_page_config(page_title="Car Price Predictor", page_icon="🚗", layout="wide")
 
-st.title("🚗 Car Price Predictor")
-st.write("Find the estimated listing price of a used car in Pakistan.")
+st.markdown("<h1 style='text-align: center;'>🚗 Car Price Predictor</h1>", unsafe_allow_html=True)
+st.markdown("<p style='text-align: center;'>Find the estimated listing price of a used car in Pakistan.</p>", unsafe_allow_html=True)
 st.divider()
 
 @st.cache_resource(show_spinner="Training the model, please wait...")
