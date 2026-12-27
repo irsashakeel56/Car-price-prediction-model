@@ -2,6 +2,8 @@
 
 A machine learning project that estimates the listing price of a used car in Pakistan. It covers data analysis, data cleaning, model comparison and a Streamlit web app.
 
+**Live demo:** https://pak-car-price-predictor.streamlit.app
+
 ## 🖥️ Application Interface
 
 <img width="914" height="455" alt="image" src="https://github.com/user-attachments/assets/24fb2500-56e7-4acf-ab58-d4fc0dfcf3f9" />
@@ -83,8 +85,7 @@ Car-price-prediction/
    ```bash
    pip install -r requirements.txt
    ```
-4. Run all cells in `python/model-training.ipynb`. This trains the model and saves it to `models/`.
-5. Start the app:
+4. Start the app:
    ```bash
    cd python
    streamlit run app.py
